@@ -4,14 +4,14 @@
    Keep text dark on light backgrounds (or the reverse) so it stays readable.
    ========================================================================== */
 :root {
-  --brand: #1e3a8a; /* main colour: header, headings, links, buttons */
-  --brand-dark: #172554; /* darker shade: the current page in the menu */
+  --brand: #991b1b; /* main colour: header, headings, links, buttons */
+  --brand-dark: #5f1212; /* darker shade: the current page in the menu */
   --text-on-brand: #ffffff; /* text on top of the two colours above */
   --background: #ffffff; /* page background */
-  --soft-background: #eff4fc; /* light panels and the footer */
-  --text: #1a2233; /* normal text */
-  --muted-text: #465468; /* quieter text: sources and small notes */
-  --border: #c3d0e6; /* lines around boxes */
+  --soft-background: #fdf2f2; /* light panels and the footer */
+  --text: #2a1a1a; /* normal text */
+  --muted-text: #654a4a; /* quieter text: sources and small notes */
+  --border: #e6c8c8; /* lines around boxes */
 }
 
 /* ==========================================================================
