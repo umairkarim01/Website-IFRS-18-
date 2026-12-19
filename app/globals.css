@@ -1,0 +1,237 @@
+/* ==========================================================================
+   COLOURS - change the theme here and nowhere else.
+   Each line is a name and a colour code. Change only the code after the colon.
+   Keep text dark on light backgrounds (or the reverse) so it stays readable.
+   ========================================================================== */
+:root {
+  --brand: #14532d; /* main colour: header, headings, links, buttons */
+  --brand-dark: #0b3a1e; /* darker shade: the current page in the menu */
+  --text-on-brand: #ffffff; /* text on top of the two colours above */
+  --background: #ffffff; /* page background */
+  --soft-background: #f0f7f2; /* light panels and the footer */
+  --text: #1c2620; /* normal text */
+  --muted-text: #4a5a50; /* quieter text: sources and small notes */
+  --border: #c3d5c9; /* lines around boxes */
+}
+
+/* ==========================================================================
+   LAYOUT - sizes and spacing. No colour codes below this line.
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Keeps the content in a readable column in the middle of the screen. */
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+main {
+  flex: 1;
+  padding: 2rem 0 3rem;
+}
+
+h1,
+h2 {
+  color: var(--brand);
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+}
+
+h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.35rem;
+}
+
+a {
+  color: var(--brand);
+}
+
+/* A clear outline for people who move around with the keyboard. */
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Header and menu */
+.site-header {
+  background: var(--brand);
+  color: var(--text-on-brand);
+}
+
+.site-header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.site-name {
+  font-weight: 700;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.site-header nav a {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  color: var(--text-on-brand);
+  text-decoration: none;
+}
+
+.site-header nav a:hover {
+  text-decoration: underline;
+}
+
+.site-header nav a[aria-current="page"] {
+  background: var(--brand-dark);
+  font-weight: 600;
+}
+
+.site-header a:focus-visible {
+  outline-color: var(--text-on-brand);
+}
+
+/* On phones, a slightly smaller menu keeps all four links on one line. */
+@media (max-width: 480px) {
+  .site-header nav {
+    gap: 0;
+  }
+
+  .site-header nav a {
+    padding: 0.5rem 0.35rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Footer */
+.site-footer {
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+  background: var(--soft-background);
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
+
+/* Boxes */
+.intro {
+  font-size: 1.15rem;
+}
+
+.card {
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--background);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+/* Two boxes side by side, or one under the other on a phone. */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 1rem;
+}
+
+.card-list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.note {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--brand);
+  background: var(--soft-background);
+}
+
+.note p {
+  margin: 0;
+}
+
+.source {
+  margin: 0.75rem 0 0;
+  color: var(--muted-text);
+  font-size: 0.9rem;
+}
+
+.note .source {
+  margin-top: 0.5rem;
+}
+
+.big-text {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+/* Month picker */
+.month-picker {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin: 0.5rem 0 1.5rem;
+  padding: 0.6rem;
+  border: 1px solid var(--brand);
+  border-radius: 6px;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+}
+
+/* Checklist */
+.task {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.task input {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0.1rem 0 0;
+  accent-color: var(--brand);
+}
+
+.task-title {
+  display: block;
+  font-weight: 600;
+}
+
+/* Lines the source up with the task text, past the tick box. */
+.card-list .task + .source {
+  margin-left: 2.15rem;
+}

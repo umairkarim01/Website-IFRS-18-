@@ -1,0 +1,21 @@
+# Files GitHub Desktop should leave out of the repository.
+
+# Downloaded packages (recreated by "npm install")
+node_modules/
+
+# Files made when the site is run or built
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Vercel's local settings
+.vercel/
+
+# Secrets (this site has none, but this keeps them out if any are ever added)
+.env*
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
