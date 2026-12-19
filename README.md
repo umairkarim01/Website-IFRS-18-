@@ -32,7 +32,7 @@ npm run build
 
 1. Open `app/globals.css` in any text editor, such as Notepad.
 2. At the top, find the list that starts with `--brand`. Each line has a note saying what it colours.
-3. Change only the code after the colon. For navy blue, for example, change `--brand: #14532d;` to `--brand: #1e3a8a;` and `--brand-dark` to `#172554`.
+3. Change only the code after the colon. For dark green, for example, change `--brand: #1e3a8a;` to `--brand: #14532d;` and `--brand-dark` to `#0b3a1e`.
 4. Save the file. If the site is running, the page updates by itself.
 
 All the site's colours are in that list. Keep strong contrast between text and background so the site stays readable.
